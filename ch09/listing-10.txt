@@ -1,0 +1,4 @@
+echo '<p>Referral now needed above GBP 50000.</p>' \
+  >> data/landing/guidelines/east/GL-0002.html
+make run-local RUN_ID=m1
+embedded 3 chunks with fake-hash-384@1; 2 from the cache

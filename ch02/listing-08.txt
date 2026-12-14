@@ -1,0 +1,2 @@
+ClaimRecord contract: 1 violation: CLM-00007 region:
+Input should be 'north', 'south', 'east' or 'west'

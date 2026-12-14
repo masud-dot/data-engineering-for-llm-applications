@@ -1,0 +1,4 @@
+characters per document  wordings  2730.000  -  True  False
+documents  wordings  60.000  -  True  False
+share of pages scanned  endorsements  1.000  -  True  False
+share of pages scanned  wordings  0.000  -  True  False

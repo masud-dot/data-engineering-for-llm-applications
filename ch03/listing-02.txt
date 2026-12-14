@@ -1,0 +1,29 @@
+  airflow:
+    image: llmdata-airflow:local
+    build:
+      context: ../..
+      dockerfile: deploy/airflow/Dockerfile
+      args:
+        AIRFLOW_BASE: ${AIRFLOW_BASE:?pass --env-file
+          images.env}
+    command: standalone
+    user: "${AIRFLOW_UID:-50000}:0"
+    depends_on:
+      postgres: {condition: service_healthy}
+    env_file: airflow.env
+    environment:
+      <<: *pg
+      AIRFLOW__API_AUTH__JWT_SECRET: ${AIRFLOW_JWT_SECRET}
+      AIRFLOW__API__SECRET_KEY: ${AIRFLOW_SECRET_KEY}
+      LLMDATA_UNTIL: ${UNTIL:-ch20}
+      LLMDATA_PROFILE: ${PROFILE:-}
+    volumes:
+      - ../../src:/opt/llmdata/src:ro
+      - ../../dags:/opt/airflow/dags:ro
+      - ../../pipelines:/opt/llmdata/pipelines:ro
+      - ../../data:/opt/llmdata/data
+      - models:/opt/llmdata/models
+    ports: ["127.0.0.1:8080:8080"]
+volumes:
+  pgdata:
+  models:

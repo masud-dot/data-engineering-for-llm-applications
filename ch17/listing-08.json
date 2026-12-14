@@ -1,0 +1,7 @@
+{"messages": [
+ {"role": "system", "content": "Summarise the claim note for a
+  claims handler."},
+ {"role": "user", "content": "Caller [NAME] ([PHONE], [EMAIL])
+  reported endorsement warranty repair notice escape ..."},
+ {"role": "assistant", "content": "Reported endorsement warranty
+  repair. Also mentions outbuilding, water, survey."}]}

@@ -1,0 +1,3 @@
+cleaned 520 documents; languages {'en': 518, 'cy': 2}
+near-duplicates marked: 3
+documents/30-clean done in 1.0s

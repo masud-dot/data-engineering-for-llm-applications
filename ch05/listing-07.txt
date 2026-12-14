@@ -1,0 +1,3 @@
+staged {'upsert': 520}
+parsed 520 documents; 50 pages by OCR
+documents/20-parse done in 144.9s

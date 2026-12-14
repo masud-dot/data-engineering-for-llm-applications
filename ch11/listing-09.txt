@@ -1,0 +1,6 @@
+staged {'upsert': 22, 'delete': 6}
+reconcile: 2 orphaned documents staged
+33 chunks from 22 documents
+embedded 33 chunks with fake-hash-384@1; 11 from the cache
+index writer DirectWriter: 30 documents
+checkpoints advanced

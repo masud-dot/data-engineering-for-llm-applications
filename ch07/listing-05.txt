@@ -1,0 +1,2 @@
+params.size = 900
+params.headings = "^(\\d+\\. \\S|#{2,3} )"

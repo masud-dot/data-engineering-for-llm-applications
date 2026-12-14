@@ -1,0 +1,5 @@
+run night-1 open; abandoned none
+staged {'upsert': 22, 'delete': 6}
+identified 33 chunks; 0 new versions recorded
+embedded 33 chunks with fake-hash-384@1; 33 from the cache
+committed 30 documents

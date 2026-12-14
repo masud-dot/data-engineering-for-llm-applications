@@ -1,0 +1,12 @@
+src/llmdata/       the package, one module per stage:
+  contracts/ pipeline/ synthetic/ ingest/ parse/ clean/
+  chunk/ identity/ embed/ index/ freshness/ quality/
+  privacy/ datasets/ agents/ cost/ ops/
+dags/factory.py    builds one Airflow DAG per pipeline
+pipelines/         stage files that define each pipeline
+deploy/            Compose files, the Airflow image, SQL
+data/              the generated corpus, never committed
+tests/             unit, integration and end-to-end tests
+tools/             spike, listing and version checks
+docs/              verification record, troubleshooting
+versions.toml      every version the book names

@@ -1,0 +1,11 @@
+ok   freshness     wordings: 0:02:28 of 4:00:00
+ok   freshness     endorsements: 0:02:28 of 1 day, 0:00:00
+ok   freshness     guidelines: 0:02:28 of 1 day, 0:00:00
+ok   freshness     emails: 0:02:28 of 4:00:00
+ok   freshness     claims: 0:02:28 of 1:00:00
+ok   run-stuck     0 runs running over two hours; limit 0
+ok   claim-facts   0 seconds since claim facts were read;
+                   limit 900
+ok   evaluation    0 hours since the last evaluation score;
+                   limit 26
+ok   quality-gate  0 accepted failures in seven days; limit 0

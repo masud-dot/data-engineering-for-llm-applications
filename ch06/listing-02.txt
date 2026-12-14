@@ -1,0 +1,3 @@
+params.boilerplate = [
+  "^Quillmere Mutual · (internal|page \\d+ of \\d+)$",
+]

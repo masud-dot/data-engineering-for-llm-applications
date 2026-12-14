@@ -1,0 +1,11 @@
+                               now     planned
+documents                      520         520
+chunks                       1,087       1,025
+characters                 527,478     525,009
+stored MB                     7.00        6.62
+£/month embedding             0.01        0.01
+£/month storage               0.08        0.08
+£/month prompts              65.92      111.33
+£/month answers             144.00      144.00
+£/month total               210.02      255.42
+£ re-embed, once              0.20        0.20

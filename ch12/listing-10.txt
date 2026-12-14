@@ -1,0 +1,5 @@
+night-0  incremental  succeeded  e739d1d4ee7e  520  19:01  02:13
+night-1  incremental  succeeded  5d8c1b292663  30  19:05  00:02
+backfill-1  backfill  succeeded  5d8c1b292663  100  19:05  00:01
+backfill-2  backfill  succeeded  5d8c1b292663  6  19:05  00:00
+backfill-3  backfill  succeeded  5d8c1b292663  0  19:05  00:00

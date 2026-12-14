@@ -1,0 +1,2 @@
+1087 chunks from 520 documents
+documents/40-chunk done in 0.1s

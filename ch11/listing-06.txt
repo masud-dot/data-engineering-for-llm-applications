@@ -1,0 +1,18 @@
+CONNECTOR = {
+    "connector.class": f"{PG}.PostgresConnector",
+    "plugin.name": "pgoutput",
+    "database.hostname": "postgres",
+    "database.user": "llmdata",
+    "database.password": "${env:PGPASSWORD}",
+    "database.dbname": "source",
+    "table.include.list": "public.claims",
+    "topic.prefix": "source",
+    "slot.name": "llmdata_claims",
+    "publication.autocreate.mode": "all_tables",
+    "tombstones.on.delete": "true",
+    "topic.creation.default.partitions": "1",
+    "topic.creation.default.replication.factor": "1",
+    "topic.creation.default.cleanup.policy": "compact",
+    "topic.creation.default.segment.ms": DAY_MS,
+    "topic.creation.default.max.compaction.lag.ms": DAY_MS,
+}

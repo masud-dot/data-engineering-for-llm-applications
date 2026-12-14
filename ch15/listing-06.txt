@@ -1,0 +1,2 @@
+redacted {'email': 200, 'phone': 315, 'name': 315}
+  in 520 documents

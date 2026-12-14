@@ -1,0 +1,3 @@
+FAIL freshness     claims: 2:02:28 of 1:00:00
+FAIL claim-facts   7201 seconds since claim facts were read;
+                   limit 900

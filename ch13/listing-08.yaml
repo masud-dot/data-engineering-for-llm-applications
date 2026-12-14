@@ -1,0 +1,4 @@
+backfill: 60 documents staged, 0 still to do
+FAILED documents that lost text: 60, bound 0
+FAILED characters per document drift (wordings): 0.489,
+    bound 0.3
