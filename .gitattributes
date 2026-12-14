@@ -1,0 +1,7 @@
+# Normalise line endings so listings look the same on every platform.
+* text=auto eol=lf
+
+# Listings are book excerpts: count them in GitHub language stats,
+# but render the chapter indexes as documentation.
+ch*/README.md linguist-documentation
+*.dockerfile linguist-language=Dockerfile
