@@ -26,6 +26,7 @@
 ![Python](https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-pgvector-4169E1?logo=postgresql&logoColor=white)
 ![Airflow](https://img.shields.io/badge/Apache-Airflow-017CEE?logo=apacheairflow&logoColor=white)
+[![License: MIT](https://img.shields.io/badge/license-MIT-16a34a)](LICENSE)
 
 </div>
 
@@ -117,6 +118,16 @@ The extension tells you what a listing is, so GitHub highlights it correctly:
 | Embeddings | fastembed (BAAI/bge-small-en-v1.5), Apache Spark |
 | Change data capture | Debezium, Kafka |
 | Agents | Model Context Protocol (MCP) |
+
+## Download and reuse
+
+The code is released under the [MIT License](LICENSE): you are free to copy, adapt and use it in your own projects, commercial ones included. Download everything with **Code → Download ZIP** above, or clone it:
+
+```bash
+git clone https://github.com/masud-dot/data-engineering-for-llm-applications.git
+```
+
+The license covers the code in this repository. The book's text and figures remain © the author.
 
 ## Feedback and errata
 
